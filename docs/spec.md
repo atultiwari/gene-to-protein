@@ -46,7 +46,7 @@ protein = **Met-Glu-Leu-Lys-Ala-Trp-Phe-Gly** (N→C), 8 amino acids, then stop.
 | 7 | Terminate | Cytoplasm | No tRNA reads a stop codon. Release factor eRF1 (with eRF3-GTP) enters the A site; the bond to the last tRNA is hydrolysed and the protein is freed; the subunits separate. | Free polypeptide, Met…Gly. |
 | 8 | Fold | Cytoplasm | The chain folds into its native shape, helped by chaperones (e.g. Hsp70). Shown with a schematic longer protein: our 8-amino-acid chain is too short to form stable secondary structure. α-helix: right-handed, 3.6 residues per turn, C=O of residue n bonds N–H of n+4. β-strand arrows point N→C. | Folded protein. |
 
-## Accuracy rules (each one is a test)
+## Rules the tests check
 
 | Rule | Source |
 |---|---|

@@ -1,12 +1,14 @@
 # From Gene to Protein
 
 An animated, step-by-step walk from a human gene to a folded protein: initiation, transcription, mRNA processing,
-export, start of translation, elongation, termination and folding. Built as an accurate answer to a popular but wrong
-AI-made GIF shared on LinkedIn.
+export, start of translation, elongation, termination and folding. Made in response to a popular AI-made GIF
+shared on LinkedIn that had several errors.
 
 **Live:** https://atultiwari.github.io/gene-to-protein/
 
-## Why it is accurate
+## Check it yourself
+
+Please do not take it on trust: compare each step with your own textbook and decide. What helps you check:
 
 - **One gene, everything computed.** `js/gene.mjs` holds one short teaching gene. Template strand, pre-mRNA,
   spliced mRNA, codons, anticodons and the protein are all computed by `js/model.mjs` (standard genetic code). No base or
@@ -16,6 +18,7 @@ AI-made GIF shared on LinkedIn.
   the drawing geometry (RNA over the template base it copies, anticodon over its codon, β-strand arrows N→C).
 - **Claims sheet.** `docs/spec.md` lists every claim with its textbook chapter, and what was simplified on purpose.
   Each row still needs a subject-expert tick and page numbers (status: proof of concept, not yet reviewed).
+- **Found something wrong?** Open an issue: https://github.com/atultiwari/gene-to-protein/issues
 
 ## Run
 
