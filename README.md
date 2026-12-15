@@ -1,10 +1,12 @@
 # From Gene to Protein
 
 An animated, step-by-step walk from a human gene to a folded protein: initiation, transcription, mRNA processing,
-export, start of translation, elongation, termination and folding. Made in response to a popular AI-made GIF
-shared on LinkedIn that had several errors.
+export, start of translation, elongation, termination and folding. Inspired by a DNA-to-protein animation
+shared on LinkedIn.
 
 **Live:** https://atultiwari.github.io/gene-to-protein/
+
+![The full run, slowed down](media/gene-to-protein-slow.gif)
 
 ## Check it yourself
 
